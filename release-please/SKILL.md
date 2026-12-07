@@ -1,3 +1,8 @@
+---
+name: release-please
+description: "Trigger a release-please PR for a specific version: creates a chore/trigger-release-<version> branch with an empty commit carrying a Release-As trailer, pushes it and opens a PR. Use when invoked as /release-please <version> (for example /release-please 2.3.0), or when asked to force release-please to release a specific version."
+---
+
 # Release Please Trigger
 
 Trigger a release-please PR for a specific version.
